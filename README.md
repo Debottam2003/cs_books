@@ -25,12 +25,13 @@ This repository is a personal library of Computer Science reference books, textb
 
 | Topic | | Count |
 |---|---|---|
-| Web Dev | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰ | 15 |
-| Software Engineering | ▰▰▰▰▰▰▰▰▰▰▰▰▰ | 13 |
+| Software Engineering | ▰▰▰▰▰▰▰▰▰▰▰▰▰ | 18 |
+| Web Dev | ▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰ | 14 |
+| CyberSecurity | ▰▰▰▰▰▰▰▰▰▰▰▰▰ | 14 |
+| Linux | ▰▰▰▰▰▰▰▰ | 12 |
+| DevOps | ▰▰▰▰▰▰▰ | 11 |
 | Cloud Computing | ▰▰▰▰▰▰▰▰ | 8 |
-| Linux | ▰▰▰▰▰▰▰▰ | 8 |
-| DevOps | ▰▰▰▰▰▰▰ | 7 |
-| System Design | ▰▰▰▰▰▰ | 6 |
+| System Design | ▰▰▰▰▰▰ | 7 |
 | AI · Architecture · Golang · Networking | ▰▰▰▰ | 4 each |
 | Cryptography · Python | ▰▰▰ | 3 each |
 | C · DBMS · Java · OS · Discrete Math | ▰▰ | 2 each |
